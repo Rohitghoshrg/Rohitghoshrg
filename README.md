@@ -32,7 +32,27 @@ I love turning ideas into working digital experiences — responsive websites, e
 
 ---
 
-## 🪐 Recent Achievements
+## 🪐 My Solar System
+
+One universe, eight orbits — each planet represents an area of my work:
+
+| Planet | Orbit | What it represents |
+|---|---|---|
+| ☀️ **Sun** | Core | Rohit Ghosh — Web Developer & Digital Marketer |
+| 🟤 **Mercury** | Speed | Fast, responsive front-end development |
+| 🟡 **Venus** | Design | Beautiful UI, branding & visual identity |
+| 🌍 **Earth** | Home | Bangladesh — building for local businesses & people |
+| 🔴 **Mars** | Ambition | Automation systems & bold experiments |
+| 🟠 **Jupiter** | Scale | E-commerce & full-stack applications |
+| 🪐 **Saturn** | Rings of reach | Digital marketing, SEO & influencer campaigns |
+| 🔵 **Uranus** | Innovation | AI, machine learning & research (Beyond Sentiment) |
+| 🔷 **Neptune** | Depth | Data, databases & deep technical foundations |
+
+<p align="center"><i>✨ Constellations of projects, shooting stars of ideas — guided by one north star: build things that shine. 🌠</i></p>
+
+---
+
+## 🏆 Recent Achievements
 
 | 🌟 Achievement | 💫 Details |
 |---|---|
