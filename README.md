@@ -7,6 +7,8 @@
 </p>
 
 <p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Welcome to my galaxy</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
+<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
+
 
 <p align="center">
   <a href="https://rohitghoshrg.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B0033?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -30,7 +32,7 @@ I love turning ideas into working digital experiences — responsive websites, e
 
 ---
 
-## 🏆 Recent Achievements
+## 🪐 Recent Achievements
 
 | 🌟 Achievement | 💫 Details |
 |---|---|
@@ -41,7 +43,7 @@ I love turning ideas into working digital experiences — responsive websites, e
 
 ---
 
-## 🛠️ Tech Universe
+## 🌌 Tech Universe
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,java,c,cpp,mysql,firebase,git,github,vscode,androidstudio,wordpress,figma,vercel&perline=11" alt="Skills"/>
@@ -86,7 +88,7 @@ I love turning ideas into working digital experiences — responsive websites, e
 
 ---
 
-## 📊 GitHub Galaxy Stats
+## 🔭 GitHub Galaxy Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Rohitghoshrg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0033" alt="GitHub stats" height="165"/>
@@ -103,7 +105,7 @@ I love turning ideas into working digital experiences — responsive websites, e
 
 ---
 
-## 📬 Let's Connect Across the Universe
+## 👨‍🚀 Let's Connect Across the Universe
 
 <p align="center">
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
