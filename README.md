@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Rohit%20Ghosh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Digital%20Marketer&descAlignY=58&descSize=18" alt="Rohit Ghosh — Web Developer and Digital Marketer" width="100%"/>
+  <img src="assets/banner.png" alt="Rohit Ghosh — Web Developer and Digital Marketer" width="100%"/>
 </p>
 
 <p align="center">
@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://rohitghoshrg.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/rohitghoshbd/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Collaboration%20%26%20Freelance-2EA44F?style=for-the-badge" alt="Open to work and collaboration"/>
   <img src="https://komarev.com/ghpvc/?username=Rohitghoshrg&style=flat-square&color=2C5364&label=Profile+Views" alt="Profile views"/>
 </p>
 
@@ -25,6 +26,7 @@ I'm **Rohit Ghosh**, a **Web Developer & Digital Marketer** from **Dhaka, Bangla
 | **Decode Labs** | Frontend Development Intern (remote), since 12 Dec 2026 |
 | **Research** | *Beyond Sentiment* (FYDP) — detecting emotional distress and support-seeking in Bangla social media using multi-task learning |
 | **Focus** | Web Development · Digital Marketing · SEO · Business Automation · AI-powered tools |
+| **Currently** | Learning advanced React/Next.js, AI automation workflows & performance marketing |
 
 ## Recent Achievements
 
@@ -80,6 +82,10 @@ I'm **Rohit Ghosh**, a **Web Developer & Digital Marketer** from **Dhaka, Bangla
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote"/>
+</p>
 
 <p align="center">
   <b>Let's connect:</b>
