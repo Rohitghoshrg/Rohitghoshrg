@@ -18,6 +18,7 @@
 I'm **Rohit Ghosh**, a Web Developer & Digital Marketer from Dhaka, Bangladesh, and a CSE final-semester student at **Southeast University** (CGPA 3.71/4.00). I build responsive websites, e-commerce experiences, automation systems, and data-driven marketing campaigns.
 
 - **Exito Agency** — Digital marketing & web development (influencer campaign management), since Nov 2026
+- **BIZTRADE** — Intern at a B2B marketplace (Banani, Dhaka): digital marketing, web development, client service delivery, and service pricing
 - **Decode Labs** — Frontend Development Intern (remote), since 12 Dec 2026
 - **Research** — *Beyond Sentiment* (FYDP): detecting emotional distress and support-seeking in Bangla social media using multi-task learning
 - **Focus** — Web Development · Digital Marketing · SEO · Business Automation · AI-powered tools
@@ -29,6 +30,7 @@ I'm **Rohit Ghosh**, a Web Developer & Digital Marketer from Dhaka, Bangladesh, 
 | **NSDA Level 3 — Digital Marketing (Competent)** | Digital Marketing for Freelancing — Level 3, Dec 2026 · SMM, SEO, SEM · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7538832348822282240/) |
 | **BCS ICT Fest 2026 — Certificate of Appreciation** | Volunteer, Bangladesh Computer Society · 11 Dec 2026 · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7538957259301732352/) |
 | **WhatsApp Business Automation** | Built my first WhatsApp automation system — 3-stage messaging, spreadsheet customization, 8 smart features · [Repository](https://github.com/Rohitghoshrg/whatsapp-business-automation) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7539050224615542784/) |
+| **BIZTRADE — B2B Marketplace** | Intern (Banani, Dhaka) · Digital marketing, web development, client service delivery & service pricing · [Website](https://biztrade-seven.vercel.app/) |
 | **Decode Labs Internship** | Frontend Development Intern · Project 1: [Discover Bangladesh](https://github.com/Rohitghoshrg/discover-bangladesh) — [live](https://discover-bangladesh-rohitghoshexito-2510.vercel.app/) |
 
 ## Skills
@@ -45,6 +47,7 @@ I'm **Rohit Ghosh**, a Web Developer & Digital Marketer from Dhaka, Bangladesh, 
 |---|---|---|
 | [My-Portfolio](https://github.com/Rohitghoshrg/My-Portfolio) | Personal portfolio — [live](https://rohitghoshrg.github.io/My-Portfolio/) | HTML · CSS · JavaScript |
 | [WhatsApp Business Automation](https://github.com/Rohitghoshrg/whatsapp-business-automation) | 3-stage client messaging, daily spreadsheet customization, 8 toggleable smart features, safety limits | Node.js · JavaScript |
+| [BIZTRADE Website](https://biztrade-seven.vercel.app/) | B2B marketplace website — published live, responsive across phone, tablet & laptop | HTML · CSS · JavaScript · Vercel |
 | [ShopNest](https://github.com/Rohitghoshrg/shopnest) | Online shop for Bangladesh — 450 products, cart, checkout, order tracking, admin — [live](https://rohitghoshrg.github.io/shopnest/) | HTML · CSS · JS · Firebase |
 | [MySpace](https://github.com/Rohitghoshrg/MySpace) | Private personal hub — notes, collections, Google Drive — [live](https://myspace-check.vercel.app) | Next.js · React · TypeScript |
 | [RG Daily Planner](https://github.com/Rohitghoshrg/Rohit-rg) | Smart tasks, reminders, recurring tasks, calendar, analytics | React · TypeScript · Vite · Tailwind |
