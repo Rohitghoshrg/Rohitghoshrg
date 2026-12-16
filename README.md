@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://rohitghoshrg.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0F2027?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/rohitghoshbd/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:rohitrinkughosh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=Rohitghoshrg&style=flat-square&color=2C5364&label=Profile+Views" alt="Profile views"/>
 </p>
 
@@ -86,7 +85,6 @@ I'm **Rohit Ghosh**, a **Web Developer & Digital Marketer** from **Dhaka, Bangla
   <b>Let's connect:</b>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">LinkedIn</a> ·
-  <a href="mailto:rohitrinkughosh@gmail.com">rohitrinkughosh@gmail.com</a> ·
   Dhaka, Bangladesh
 </p>
 
