@@ -2,8 +2,16 @@
   <img src="assets/banner.png" alt="Rohit Ghosh — Web Developer and Digital Marketer" width="100%"/>
 </p>
 
+<h1 align="center">Hi, I'm Rohit Ghosh</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=3000&pause=1000&color=2C7FB8&center=true&vCenter=true&width=650&lines=Web+Developer+%26+Digital+Marketer;Building+websites%2C+automation+%26+marketing+systems;CSE+Final+Semester+%7C+Southeast+University" alt="Web Developer and Digital Marketer" />
+  <b>Web Developer &amp; Digital Marketer</b> · Dhaka, Bangladesh<br/>
+  I build responsive websites, e-commerce experiences, business automation systems,<br/>
+  and data-driven marketing campaigns that help businesses grow online.
+</p>
+
+<p align="center">
+  CSE Final Semester, Southeast University · Exito Agency · BIZTRADE · Decode Labs
 </p>
 
 <p align="center">
@@ -15,60 +23,59 @@
 
 ---
 
-## About Me
+## Start Here
 
-I'm **Rohit Ghosh**, a **Web Developer & Digital Marketer** from **Dhaka, Bangladesh**, and a CSE final-semester student at **Southeast University** (CGPA 3.71/4.00). I build responsive websites, e-commerce experiences, business automation systems, and data-driven marketing campaigns.
+The projects that best represent my work:
 
-| | |
-|---|---|
-| **Exito Agency** | Digital marketing & web development — influencer campaign management, since Nov 2026 |
-| **BIZTRADE** | Intern at a B2B marketplace (Banani, Dhaka) — digital marketing, web development, client service delivery & service pricing |
-| **Decode Labs** | Frontend Development Intern (remote), since 12 Dec 2026 |
-| **Research** | *Beyond Sentiment* (FYDP) — detecting emotional distress and support-seeking in Bangla social media using multi-task learning |
-| **Focus** | Web Development · Digital Marketing · SEO · Business Automation · AI-powered tools |
-| **Currently** | Learning advanced React/Next.js, AI automation workflows & performance marketing |
+- **[WhatsApp Business Automation](https://github.com/Rohitghoshrg/whatsapp-business-automation)** — 3-stage client messaging and follow-up system with daily spreadsheet customization, 8 toggleable smart features, and built-in safety limits.
+- **[My Portfolio](https://github.com/Rohitghoshrg/My-Portfolio)** — my personal portfolio as a Web Developer & Digital Marketer. [Live site](https://rohitghoshrg.github.io/My-Portfolio/)
+- **[ShopNest](https://github.com/Rohitghoshrg/shopnest)** — online shop for Bangladesh with 450 products, cart, checkout, order tracking, and admin panel. [Live site](https://rohitghoshrg.github.io/shopnest/)
+- **[MySpace](https://github.com/Rohitghoshrg/MySpace)** — personal hub app for notes, collections, and files, built with Next.js and TypeScript. [Live site](https://myspace-check.vercel.app)
+- **[RG Daily Planner](https://github.com/Rohitghoshrg/Rohit-rg)** — smart tasks, reminders, recurring tasks, calendar, and productivity analytics.
+- **[BIZTRADE Website](https://biztrade-seven.vercel.app/)** — B2B marketplace website, published live and responsive across phone, tablet, and laptop.
 
-## Recent Achievements
+**More projects:** [Discover Bangladesh](https://github.com/Rohitghoshrg/discover-bangladesh) ([live](https://discover-bangladesh-rohitghoshexito-2510.vercel.app/)) · [Agro-BD](https://github.com/Rohitghoshrg/Agro-BD) — agriculture support app for farmers · [3D Classroom](https://github.com/Rohitghoshrg/3D-Classroom) — interactive OpenGL graphics project
 
-| Achievement | Details |
-|---|---|
-| **NSDA Level 3 — Digital Marketing (Competent)** | Digital Marketing for Freelancing — Level 3, Dec 2026 · SMM, SEO, SEM · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7538832348822282240/) |
-| **BCS ICT Fest 2026 — Certificate of Appreciation** | Volunteer, Bangladesh Computer Society · 11 Dec 2026 · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7538957259301732352/) |
-| **WhatsApp Business Automation** | Built my first WhatsApp automation system — 3-stage messaging, spreadsheet customization, 8 smart features · [Repository](https://github.com/Rohitghoshrg/whatsapp-business-automation) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7539050224615542784/) |
-| **BIZTRADE — B2B Marketplace** | Intern (Banani, Dhaka) · Digital marketing, web development, client service delivery & service pricing · [Website](https://biztrade-seven.vercel.app/) |
-| **Decode Labs Internship** | Frontend Development Intern · Project 1: [Discover Bangladesh](https://github.com/Rohitghoshrg/discover-bangladesh) — [live](https://discover-bangladesh-rohitghoshexito-2510.vercel.app/) |
+---
 
-## Tech Stack & Skills
+## What I Do
+
+### Web Development
+Responsive websites and web apps — HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, WordPress, Firebase, MySQL.
+
+### Digital Marketing
+SEO, social media marketing, influencer campaign management, and performance-focused content that turns visitors into customers.
+
+### Automation & Tools
+Business automation systems, WhatsApp client messaging workflows, Python, Git & GitHub, VS Code, Figma, Vercel.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,java,c,cpp,mysql,firebase,git,github,vscode,wordpress,figma,vercel&perline=10" alt="Tech stack"/>
 </p>
 
-<p align="center">
-  <b>Also:</b> SEO · Social Media Marketing · Digital Marketing · OpenGL · Machine Learning · LaTeX
-</p>
+---
 
-## Featured Projects
+## Achievements & Experience
 
-| Project | Description | Tech |
-|---|---|---|
-| [My-Portfolio](https://github.com/Rohitghoshrg/My-Portfolio) | Personal portfolio — [live](https://rohitghoshrg.github.io/My-Portfolio/) | HTML · CSS · JavaScript |
-| [WhatsApp Business Automation](https://github.com/Rohitghoshrg/whatsapp-business-automation) | 3-stage client messaging, daily spreadsheet customization, 8 toggleable smart features, safety limits | Node.js · JavaScript |
-| [BIZTRADE Website](https://biztrade-seven.vercel.app/) | B2B marketplace website — published live, responsive across phone, tablet & laptop | HTML · CSS · JavaScript · Vercel |
-| [ShopNest](https://github.com/Rohitghoshrg/shopnest) | Online shop for Bangladesh — 450 products, cart, checkout, order tracking, admin — [live](https://rohitghoshrg.github.io/shopnest/) | HTML · CSS · JS · Firebase |
-| [MySpace](https://github.com/Rohitghoshrg/MySpace) | Private personal hub — notes, collections, Google Drive — [live](https://myspace-check.vercel.app) | Next.js · React · TypeScript |
-| [RG Daily Planner](https://github.com/Rohitghoshrg/Rohit-rg) | Smart tasks, reminders, recurring tasks, calendar, analytics | React · TypeScript · Vite · Tailwind |
-| [Agro-BD](https://github.com/Rohitghoshrg/Agro-BD) | Agriculture support mobile app for farmers | Android · Java · Firebase/MySQL |
-| [3D Classroom](https://github.com/Rohitghoshrg/3D-Classroom) | Interactive 3D classroom — transformations, camera, lighting | C++ · OpenGL · GLFW · GLAD · GLM |
-| [Discover Bangladesh](https://github.com/Rohitghoshrg/discover-bangladesh) | Static travel webpage (Decode Labs Project 1) — [live](https://discover-bangladesh-rohitghoshexito-2510.vercel.app/) | HTML · CSS |
+| | |
+|---|---|
+| **NSDA Level 3 — Digital Marketing (Competent)** | Digital Marketing for Freelancing — Level 3, Dec 2026 · SMM, SEO, SEM · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7538832348822282240/) |
+| **BCS ICT Fest 2026 — Certificate of Appreciation** | Volunteer, Bangladesh Computer Society · 11 Dec 2026 · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7538957259301732352/) |
+| **WhatsApp Business Automation** | Built my first WhatsApp automation system — 3-stage messaging, spreadsheet customization, 8 smart features · [Repository](https://github.com/Rohitghoshrg/whatsapp-business-automation) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7539050224615542784/) |
+| **Exito Agency** | Digital marketing & web development — influencer campaign management, since Nov 2026 |
+| **BIZTRADE — B2B Marketplace** | Intern (Banani, Dhaka) · Digital marketing, web development, client service delivery & service pricing · [Website](https://biztrade-seven.vercel.app/) |
+| **Decode Labs** | Frontend Development Intern (remote), since 12 Dec 2026 · Project 1: [Discover Bangladesh](https://github.com/Rohitghoshrg/discover-bangladesh) — [live](https://discover-bangladesh-rohitghoshexito-2510.vercel.app/) |
+| **Research** | *Beyond Sentiment* (FYDP) — detecting emotional distress and support-seeking in Bangla social media using multi-task learning |
 
-## Education
+---
 
-| Degree | Institution | Result |
-|---|---|---|
-| B.Sc. in CSE (Final Semester) | Southeast University, Dhaka | CGPA 3.71/4.00 |
-| HSC | Willes Little Flower School & College | GPA 4.88 |
-| SSC | Eskaton Garden High School | GPA 5.00 |
+## Current Focus
+
+- Building web products and business automation systems for real clients
+- Learning advanced React/Next.js, AI automation workflows, and performance marketing
+- Open to collaboration and freelance projects in web development and digital marketing
+
+---
 
 ## GitHub Stats
 
@@ -83,14 +90,11 @@ I'm **Rohit Ghosh**, a **Web Developer & Digital Marketer** from **Dhaka, Bangla
 
 ---
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote"/>
-</p>
+## Connect
 
 <p align="center">
-  <b>Let's connect:</b>
-  <a href="https://rohitghoshrg.github.io/My-Portfolio/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/rohitghoshbd/">LinkedIn</a> ·
+  <a href="https://rohitghoshrg.github.io/My-Portfolio/"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/rohitghoshbd/"><b>LinkedIn</b></a> ·
   Dhaka, Bangladesh
 </p>
 
