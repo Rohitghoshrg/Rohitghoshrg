@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Rohit Ghosh — Web Developer and Digital Marketer" width="100%"/>
+  <img src="assets/banner.png" alt="Rohit Ghosh — Frontend Web Developer and Digital Marketer in Bangladesh" width="100%"/>
 </p>
 
 <h1 align="center">Hi, I'm Rohit Ghosh</h1>
 
 <p align="center">
-  <b>Web Developer &amp; Digital Marketer</b> · Dhaka, Bangladesh<br/>
-  I build responsive websites, e-commerce experiences, business automation systems,<br/>
+  <b>Frontend Web Developer &amp; Digital Marketer</b> · Dhaka, Bangladesh<br/>
+  Web Developer in Bangladesh building responsive frontend websites, e-commerce experiences, WhatsApp automation systems,<br/>
   and data-driven marketing campaigns that help businesses grow online.
 </p>
 
@@ -40,8 +40,8 @@ The projects that best represent my work:
 
 ## What I Do
 
-### Web Development
-Responsive websites and web apps — HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, WordPress, Firebase, MySQL.
+### Frontend Web Development
+Responsive frontend websites and web apps — HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS. Also:  and web apps — HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, WordPress, Firebase, MySQL.
 
 ### Digital Marketing
 SEO, social media marketing, influencer campaign management, and performance-focused content that turns visitors into customers.
@@ -68,6 +68,10 @@ Business automation systems, WhatsApp client messaging workflows, Python, Git & 
 | **Research** | *Beyond Sentiment* (FYDP) — detecting emotional distress and support-seeking in Bangla social media using multi-task learning |
 
 ---
+
+## Keywords
+
+Frontend Web Developer · Web Developer Bangladesh · Digital Marketer · SEO · Social Media Marketing · WhatsApp Automation · React · Next.js · JavaScript
 
 ## Current Focus
 
