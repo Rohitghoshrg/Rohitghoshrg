@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Rohit Ghosh — Frontend Web Developer and Digital Marketer in Bangladesh" width="100%"/>
+  <img src="assets/banner-3d-motion.gif" alt="Rohit Ghosh — Frontend Web Developer and Digital Marketer in Bangladesh" width="100%"/>
 </p>
 
 <h1 align="center">Hi, I'm Rohit Ghosh 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=2C7FB8&center=true&vCenter=true&width=720&lines=Frontend+Web+Developer;Digital+Marketer+%7C+SEO+%7C+SMM;WhatsApp+Automation+Builder;Researcher+%7C+Published+Dataset" alt="Frontend Web Developer, Digital Marketer, WhatsApp Automation Builder, Researcher"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=720&lines=Frontend+Web+Developer;Digital+Marketer+%7C+SEO+%7C+SMM;WhatsApp+Automation+Builder;Researcher+%7C+Published+Dataset" alt="Frontend Web Developer, Digital Marketer, WhatsApp Automation Builder, Researcher"/>
 </p>
 
 <p align="center">
@@ -33,7 +33,23 @@
   <img src="https://img.shields.io/badge/Research-AI_%7C_ML_%7C_Datasets-7C3AED?style=flat-square" alt="Research"/>
 </p>
 
----
+
+<table align="center"><tr>
+<td align="center" width="25%">💻<br/><b>Frontend</b><br/><sub>React · Next.js · JS</sub></td>
+<td align="center" width="25%">📈<br/><b>Digital Marketing</b><br/><sub>SEO · SMM · Influencer</sub></td>
+<td align="center" width="25%">🤖<br/><b>Automation</b><br/><sub>WhatsApp · Auto-reply</sub></td>
+<td align="center" width="25%">🔬<br/><b>Research</b><br/><sub>AI · ML · Published Dataset</sub></td>
+</tr></table>
+
+
+<table align="center"><tr>
+<td align="center">👀<br/><b>Profile Views</b><br/><img src="https://komarev.com/ghpvc/?username=Rohitghoshrg&style=flat-square&color=8B5CF6&label=Visitors" alt="Visitor counter"/></td>
+<td align="center">🎯<br/><b>Current Focus</b><br/><sub>Web Products · Automation · AI</sub></td>
+<td align="center">🤝<br/><b>Open to Collaborate</b><br/><sub>Freelance · Projects · Research</sub></td>
+<td align="center">🏆<br/><b>Highlights</b><br/><sub>NSDA L3 · BCS ICT Fest · Published Dataset</sub></td>
+</tr></table>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=4&section=header" width="100%" alt=""/></p>
 
 ## 🚀 Featured Projects
 
@@ -49,7 +65,7 @@
 
 > **More:** 🌾 [Agro-BD](https://github.com/Rohitghoshrg/Agro-BD) — agriculture support for farmers · 🎓 [3D Classroom](https://github.com/Rohitghoshrg/3D-Classroom) — interactive OpenGL graphics
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=4&section=header" width="100%" alt=""/></p>
 
 ## 🧭 What I Do
 
@@ -84,7 +100,7 @@ Marketing that turns visitors into customers.
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,java,c,cpp,mysql,firebase,git,github,vscode,wordpress,figma,vercel&perline=11" alt="Tech stack"/>
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=4&section=header" width="100%" alt=""/></p>
 
 ## 🏆 Achievements & Experience
 
@@ -97,7 +113,7 @@ Marketing that turns visitors into customers.
 | 🏢 | **BIZTRADE — B2B Marketplace** | Intern, Banani Dhaka · Digital marketing, web development & client service delivery · [Website](https://biztrade-seven.vercel.app/) |
 | 💻 | **Decode Labs** | Frontend Development Intern (remote), since 12 Dec 2026 · [Discover Bangladesh](https://github.com/Rohitghoshrg/discover-bangladesh) |
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=4&section=header" width="100%" alt=""/></p>
 
 ## 🔬 Research Achievements
 
@@ -112,7 +128,7 @@ Marketing that turns visitors into customers.
 | 🧠 **Beyond Sentiment** (FYDP) | Detecting emotional distress & support-seeking in Bangla social media using multi-task learning |
 | 👁️ **Explainable Multimodal AI for Diabetic Retinopathy** | Retinal fundus images + clinical data for explainable diagnosis |
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=4&section=header" width="100%" alt=""/></p>
 
 ## 🎯 Current Focus
 
@@ -125,20 +141,24 @@ Marketing that turns visitors into customers.
   <sub><b>Keywords:</b> Frontend Web Developer · Web Developer Bangladesh · Digital Marketer · SEO · Social Media Marketing · WhatsApp Automation · React · Next.js · JavaScript</sub>
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=4&section=header" width="100%" alt=""/></p>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rohitghoshrg&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohitghoshrg&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Rohitghoshrg&show_icons=true&hide_border=true&theme=default&rank_icon=github" alt="GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohitghoshrg&layout=compact&hide_border=true&theme=default" alt="Top languages" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohitghoshrg&hide_border=true&theme=tokyonight" alt="GitHub streak" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohitghoshrg&hide_border=true&theme=default" alt="GitHub streak" height="165"/>
 </p>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=4&section=header" width="100%" alt=""/></p>
+
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohitghoshrg&theme=github-light&hide_border=true&area=true" alt="Contribution activity graph" width="100%"/></p>
+
+<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=Rohitghoshrg&theme=default&no-frame=true&column=7" alt="GitHub trophies"/></p>
 
 ## 🤝 Connect
 
@@ -153,5 +173,5 @@ Marketing that turns visitors into customers.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" alt="" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,50:DDD6FE,100:FBCFE8&height=110&section=footer" alt="" width="100%"/>
 </p>
