@@ -66,6 +66,7 @@ Business automation systems, WhatsApp client messaging workflows, Python, Git & 
 | **BIZTRADE — B2B Marketplace** | Intern (Banani, Dhaka) · Digital marketing, web development, client service delivery & service pricing · [Website](https://biztrade-seven.vercel.app/) |
 | **Decode Labs** | Frontend Development Intern (remote), since 12 Dec 2026 · Project 1: [Discover Bangladesh](https://github.com/Rohitghoshrg/discover-bangladesh) — [live](https://discover-bangladesh-rohitghoshexito-2510.vercel.app/) |
 | **Research** | *Beyond Sentiment* (FYDP) — detecting emotional distress and support-seeking in Bangla social media using multi-task learning |
+| **Research Paper** | *Explainable Multimodal AI for Diabetic Retinopathy Using Retinal Fundus Images and Clinical Data* |
 
 ---
 
