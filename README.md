@@ -75,7 +75,6 @@ Business automation systems, WhatsApp client messaging workflows, Python, Git & 
 
 - Published on **Mendeley Data** · 2 December 2026
 - DOI: [10.17632/vf269ngprc.1](https://doi.org/10.17632/vf269ngprc.1)
-- Public release: 1 January 2027 (embargo)
 - Contributors: Md Mijanur Rahman, Dipannita Chakrobortty, Ruhid Ghosh, Fariya Akter, Fouzia Hoque, Asif Iqbal
 
 ---
