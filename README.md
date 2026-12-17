@@ -69,6 +69,17 @@ Business automation systems, WhatsApp client messaging workflows, Python, Git & 
 
 ---
 
+## Research & Published Dataset
+
+📊 **[Multimodal Social Media Usage, Behavioral Habits, and Bilingual (English–Bengali) Depression Detection Dataset](https://data.mendeley.com/datasets/vf269ngprc/1)**
+
+- Published on **Mendeley Data** · 2 December 2026
+- DOI: [10.17632/vf269ngprc.1](https://doi.org/10.17632/vf269ngprc.1)
+- Public release: 1 January 2027 (embargo)
+- Contributors: Md Mijanur Rahman, Dipannita Chakrobortty, Ruhid Ghosh, Fariya Akter, Fouzia Hoque, Asif Iqbal
+
+---
+
 ## Keywords
 
 Frontend Web Developer · Web Developer Bangladesh · Digital Marketer · SEO · Social Media Marketing · WhatsApp Automation · React · Next.js · JavaScript
